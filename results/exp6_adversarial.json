@@ -1,0 +1,70 @@
+{
+  "exponential_r05": [
+    {
+      "C_TV": 0.5,
+      "wc_loss_nominal": 0.656349119808998,
+      "wc_loss_robust": 0.6463897813689902,
+      "improvement": 0.009959338440007848,
+      "nom_clean_loss": 0.6214421365203995,
+      "rob_clean_loss": 0.6294421365203994
+    },
+    {
+      "C_TV": 1.0,
+      "wc_loss_nominal": 0.6246288962511355,
+      "wc_loss_robust": 0.5784314557763099,
+      "improvement": 0.046197440474825546,
+      "nom_clean_loss": 0.5715800440997785,
+      "rob_clean_loss": 0.5625800440997785
+    },
+    {
+      "C_TV": 2.0,
+      "wc_loss_nominal": 0.6015447789240708,
+      "wc_loss_robust": 0.6004761979601096,
+      "improvement": 0.0010685809639611188,
+      "nom_clean_loss": 0.6020019028018809,
+      "rob_clean_loss": 0.6070019028018809
+    },
+    {
+      "C_TV": 4.0,
+      "wc_loss_nominal": 0.6463928556949395,
+      "wc_loss_robust": 0.6403866556110936,
+      "improvement": 0.006006200083845892,
+      "nom_clean_loss": 0.5807602810997696,
+      "rob_clean_loss": 0.6094241619954186
+    }
+  ],
+  "weibull_exp6": [
+    {
+      "C_TV": 0.5,
+      "wc_loss_nominal": 0.6699665564842792,
+      "wc_loss_robust": 0.6433759612415545,
+      "improvement": 0.02659059524272467,
+      "nom_clean_loss": 0.6729665564842793,
+      "rob_clean_loss": 0.6634505951827933
+    },
+    {
+      "C_TV": 1.0,
+      "wc_loss_nominal": 0.617397857649216,
+      "wc_loss_robust": 0.6407775401834737,
+      "improvement": -0.023379682534257706,
+      "nom_clean_loss": 0.6336073228692326,
+      "rob_clean_loss": 0.6453978576492159
+    },
+    {
+      "C_TV": 2.0,
+      "wc_loss_nominal": 0.5933962554765164,
+      "wc_loss_robust": 0.6237377157192423,
+      "improvement": -0.03034146024272588,
+      "nom_clean_loss": 0.6143962554765163,
+      "rob_clean_loss": 0.6075605967200547
+    },
+    {
+      "C_TV": 4.0,
+      "wc_loss_nominal": 0.7201789932220991,
+      "wc_loss_robust": 0.6565902046425136,
+      "improvement": 0.0635887885795855,
+      "nom_clean_loss": 0.6306073228692326,
+      "rob_clean_loss": 0.627316373377253
+    }
+  ]
+}

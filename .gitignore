@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.env
+data/*.csv
+data/*.parquet
+*.pkl
+*.h5
+*.npz.tmp

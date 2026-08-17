@@ -1,0 +1,47 @@
+[
+  {
+    "theta_fixed": 0.5,
+    "single_delay": 0.4151700000000001,
+    "single_pfa": 0.0196,
+    "single_E_tau": 0.91265,
+    "agg_delay": 0.40325000000000005,
+    "agg_pfa": 0.0,
+    "agg_E_tau": 0.90325
+  },
+  {
+    "theta_fixed": 1.0,
+    "single_delay": 0.29081000000000007,
+    "single_pfa": 0.1496,
+    "single_E_tau": 1.2479300000000002,
+    "agg_delay": 0.27875000000000005,
+    "agg_pfa": 0.0,
+    "agg_E_tau": 1.27875
+  },
+  {
+    "theta_fixed": 1.5,
+    "single_delay": 0.19189000000000006,
+    "single_pfa": 0.3652,
+    "single_E_tau": 1.51603,
+    "agg_delay": 0.1362500000000001,
+    "agg_pfa": 0.09,
+    "agg_E_tau": 1.6244999999999998
+  },
+  {
+    "theta_fixed": 2.0,
+    "single_delay": 0.11597000000000005,
+    "single_pfa": 0.5676,
+    "single_E_tau": 1.7023300000000003,
+    "agg_delay": 0.016500000000000018,
+    "agg_pfa": 0.795,
+    "agg_E_tau": 1.7832499999999998
+  },
+  {
+    "theta_fixed": 3.0,
+    "single_delay": 0.03402000000000003,
+    "single_pfa": 0.8492,
+    "single_E_tau": 1.87985,
+    "agg_delay": 0.0,
+    "agg_pfa": 1.0,
+    "agg_E_tau": 1.7977500000000004
+  }
+]
